@@ -95,3 +95,7 @@ cargo run
 The container is published to `ghcr.io/0xmichalis/partal-gallery-api:latest` by
 CI on pushes to `main`. Run it alongside a Postgres database (ideally its own
 database and role); the schema is applied automatically on startup.
+
+## License
+
+Project-owned code is licensed under [MITNC-1.0](LICENSE). Third-party code and notices remain under their original terms.

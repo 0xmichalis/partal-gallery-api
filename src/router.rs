@@ -39,7 +39,7 @@ pub struct AppState {
         title = "Partal Gallery API",
         version = env!("CARGO_PKG_VERSION"),
         description = "A thin, bearer-token authenticated per-address JSON document store for Partal user galleries (a self-hosted replacement for Supabase).",
-        license(name = "Apache-2.0", identifier = "Apache-2.0")
+        license(name = "MITNC-1.0", identifier = "LicenseRef-MITNC-1.0")
     ),
     security(("bearer_auth" = [])),
     modifiers(&SecurityAddon)

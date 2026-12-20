@@ -36,6 +36,7 @@ FROM gcr.io/distroless/cc-debian13:nonroot
 
 WORKDIR /app
 
+COPY --from=builder /usr/src/app/LICENSE /app/LICENSE
 COPY --from=builder /usr/src/app/target/release/partal-gallery-api /app/partal-gallery-api
 
 CMD ["/app/partal-gallery-api", "--listen-address", "0.0.0.0:8091"]
